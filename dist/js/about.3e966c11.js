@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self["webpackChunkthermostat"])?self["webpackChunkthermostat"]:self["webpackChunkthermostat"]=[]).push([[594],{1749:function(t,s,r){r.r(s),r.d(s,{default:function(){return i}});var a=function(){var t=this;t._self._c;return t._m(0)},e=[function(){var t=this,s=t._self._c;return s("div",{staticClass:"about"},[s("h1",[t._v("This is an about page")])])}],n=r(1656),u={},l=(0,n.A)(u,a,e,!1,null,null,null),i=l.exports}}]);
+//# sourceMappingURL=about.3e966c11.js.map
